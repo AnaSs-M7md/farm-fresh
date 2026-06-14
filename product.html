@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product</title>
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+        rel="stylesheet">
+    <!-- bootstrap css -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous"> -->
+    <!-- font awesome css -->
+    <link rel="stylesheet" href="css/all.min.css">
+    <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous"> -->
+    <!-- my style -->
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+    <button id="scrollToTopBtn" title="Go to top"><i class="fas fa-arrow-up"></i></button>
+    <div class="page">
+        <div class="product">
+            <h1>Our Product</h1>
+        </div>
+        <!-- Start Sidebar -->
+        <div class="sidebar bg-white p-20 position-fixed top-0">
+            <i class="fa-solid fa-gear setting-icon" id="set" onclick="addOpen()"></i>
+            <a class="nav-link" href="index.html">
+                <h3 class="pt-3 pb-3 d-flex align-items-center justify-content-center">
+                    <img class="rounded-5 me-2" src="img/home.jpg" alt="" width="20px" height="20px">
+                    <span>FarmFresh</span>
+                </h3>
+            </a>
+            <ul class="navbar-nav mb-lg-0">
+                <li class="nav-item active mb-2">
+                    <a class="nav-link d-flex align-items-center justify-content-start" aria-current="page" href="#">
+                        <i class="sid-icon fs-5 fa-brands fa-product-hunt p-2 me-1"></i>
+                        <span>Products Page</span>
+                    </a>
+                </li>
+                <li class="nav-item mb-2 open-basket">
+                    <a class="nav-link d-flex align-items-center justify-content-start" href="#">
+                        <i class="sid-icon fs-5 fa-solid fa-cart-shopping p-2"></i>
+                        <span>Products Basket</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <!-- End Sidebar -->
+        <!-- Start Products -->
+        <!-- <div class="container">
+            <div class="prod-list d-flex align-items-center justify-content-between pt-3 pb-3">
+                <div class="prod-list-prag text-uppercase fs-3">Product List</div>
+                <img class="selected-image position-absolute" id="selectedImage">
+                <div class="prod-list-icon position-relative">
+                    <i class="fa-solid fa-cart-shopping fs-3"></i>
+                    <span class="position-absolute d-flex align-items-center justify-content-center top-50 c">0</span>
+                </div>
+            </div>
+        </div> -->
+        <div class="container">
+            <div class="prod-list d-flex align-items-center justify-content-between pt-3 pb-3 position-relative">
+                <div class="prod-list-prag text-uppercase fs-3">Product List</div>
+                <img class="selected-image position-absolute" id="selectedImage">
+                <div class="prod-list-icon position-relative">
+                    <i class="fa-solid fa-cart-shopping fs-3"></i>
+                    <span class="position-absolute d-flex align-items-center justify-content-center top-50 c">0</span>
+                </div>
+            </div>
+        </div>
+        <div class="meat pb-5">
+            <div class="container">
+                <div class="head-sec">
+                    <h2>Meats</h2>
+                </div>
+                <div class="box-cardes">
+                    <div class="card">
+                        <img src="img/meat/ch-1.jpg" class="card-img-top" width="250" height="250" alt="...">
+                        <div class="card-body">
+                            <h3 class="card-heahing">Chicken Breast</h3>
+                            <p class="card-text">Price: 180</p>
+                            <button type="button" class="card-btn btn btn-warning">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                                Add To Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img/meat/ch-2.jpg" class="card-img-top" width="250" height="250" alt="...">
+                        <div class="card-body">
+                            <h3 class="card-heahing">full Chick</h3>
+                            <p class="card-text">Price: 110</p>
+                            <button type="button" class="card-btn btn btn-warning">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                                Add To Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img/meat/ch-3.jpg" class="card-img-top" width="250" height="250" alt="...">
+                        <div class="card-body">
+                            <h3 class="card-heahing">Indian Rooster</h3>
+                            <p class="card-text">Price: 180</p>
+                            <button type="button" class="card-btn btn btn-warning">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                                Add To Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img/meat/ch-4.jpg" class="card-img-top" width="250" height="250" alt="...">
+                        <div class="card-body">
+                            <h3 class="card-heahing">White Chick</h3>
+                            <p class="card-text">Price: 100</p>
+                            <button type="button" class="card-btn btn btn-warning">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                                Add To Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img/meat/fi-1.jpg" class="card-img-top" width="250" height="250" alt="...">
+                        <div class="card-body">
+                            <h3 class="card-heahing">Whitefish</h3>
+                            <p class="card-text">Price: 270</p>
+                            <button type="button" class="card-btn btn btn-warning">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                                Add To Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img/meat/fi-2.jpg" class="card-img-top" width="250" height="250" alt="...">
+                        <div class="card-body">
+                            <h3 class="card-heahing">McCarel's Fish</h3>
+                            <p class="card-text">Price: 350</p>
+                            <button type="button" class="card-btn btn btn-warning">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                                Add To Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img/meat/meat-1.jpg" class="card-img-top" width="250" height="250" alt="...">
+                        <div class="card-body">
+                            <h3 class="card-heahing">Beef</h3>
+                            <p class="card-text">Price: 400</p>
+                            <button type="button" class="card-btn btn btn-warning">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                                Add To Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img/meat/meat-2.jpg" class="card-img-top" width="250" height="250" alt="...">
+                        <div class="card-body">
+                            <h3 class="card-heahing">Lamb</h3>
+                            <p class="card-text">Price: 520</p>
+                            <button type="button" class="card-btn btn btn-warning">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                                Add To Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="fru pb-5">
+            <div class="container">
+                <div class="head-sec">
+                    <h2>Fruits</h2>
+                </div>
+                <div class="box-cardes">
+                    <div class="card">
+                        <img src="img/fru/apple.jpg" class="card-img-top" width="250" height="250" alt="...">
+                        <div class="card-body">
+                            <h3 class="card-heahing">Apple</h3>
+                            <p class="card-text">Price: 60</p>
+                            <button type="button" class="card-btn btn btn-warning">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                                Add To Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img/fru/apricot.jpg" class="card-img-top" width="250" height="250" alt="...">
+                        <div class="card-body">
+                            <h3 class="card-heahing">Apricot</h3>
+                            <p class="card-text">Price: 40</p>
+                            <button type="button" class="card-btn btn btn-warning">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                                Add To Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img/fru/banana.jpg" class="card-img-top" width="250" height="250" alt="...">
+                        <div class="card-body">
+                            <h3 class="card-heahing">Banana</h3>
+                            <p class="card-text">Price: 15</p>
+                            <button type="button" class="card-btn btn btn-warning">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                                Add To Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img/fru/grapes.jpg" class="card-img-top" width="250" height="250" alt="...">
+                        <div class="card-body">
+                            <h3 class="card-heahing">Grapes</h3>
+                            <p class="card-text">Price: 30</p>
+                            <button type="button" class="card-btn btn btn-warning">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                                Add To Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img/fru/guava.jpg" class="card-img-top" width="250" height="250" alt="...">
+                        <div class="card-body">
+                            <h3 class="card-heahing">Guava</h3>
+                            <p class="card-text">Price: 25</p>
+                            <button type="button" class="card-btn btn btn-warning">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                                Add To Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img/fru/kiwi.jpg" class="card-img-top" width="250" height="250" alt="...">
+                        <div class="card-body">
+                            <h3 class="card-heahing">Kiwi</h3>
+                            <p class="card-text">Price: 100</p>
+                            <button type="button" class="card-btn btn btn-warning">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                                Add To Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img/fru/mango.jpg" class="card-img-top" width="250" height="250" alt="...">
+                        <div class="card-body">
+                            <h3 class="card-heahing">Mango</h3>
+                            <p class="card-text">Price: 80</p>
+                            <button type="button" class="card-btn btn btn-warning">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                                Add To Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img/fru/orange.jpg" class="card-img-top" width="250" height="250" alt="...">
+                        <div class="card-body">
+                            <h3 class="card-heahing">Orange</h3>
+                            <p class="card-text">Price: 10</p>
+                            <button type="button" class="card-btn btn btn-warning">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                                Add To Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img/fru/peach.jpg" class="card-img-top" width="250" height="250" alt="...">
+                        <div class="card-body">
+                            <h3 class="card-heahing">Peach</h3>
+                            <p class="card-text">Price: 45</p>
+                            <button type="button" class="card-btn btn btn-warning">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                                Add To Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img/fru/strawberry.jpg" class="card-img-top" width="250" height="250" alt="...">
+                        <div class="card-body">
+                            <h3 class="card-heahing">Strawberry</h3>
+                            <p class="card-text">Price: 90</p>
+                            <button type="button" class="card-btn btn btn-warning">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                                Add To Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img/fru/watermelon.jpg" class="card-img-top" width="250" height="250" alt="...">
+                        <div class="card-body">
+                            <h3 class="card-heahing">Watermelon</h3>
+                            <p class="card-text">Price: 18</p>
+                            <button type="button" class="card-btn btn btn-warning">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                                Add To Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="veg pb-5">
+            <div class="container">
+                <div class="head-sec">
+                    <h2>Vegetables</h2>
+                </div>
+                <div class="box-cardes">
+                    <div class="card">
+                        <img src="img/veg/carrot.jpg" class="card-img-top" width="250" height="250" alt="...">
+                        <div class="card-body">
+                            <h3 class="card-heahing">Carrot</h3>
+                            <p class="card-text">Price: 15</p>
+                            <button type="button" class="card-btn btn btn-warning">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                                Add To Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img/veg/cauliflower.jpg" class="card-img-top" width="250" height="250" alt="...">
+                        <div class="card-body">
+                            <h3 class="card-heahing">Cauliflower</h3>
+                            <p class="card-text">Price: 17</p>
+                            <button type="button" class="card-btn btn btn-warning">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                                Add To Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img/veg/celery.jpg" class="card-img-top" width="250" height="250" alt="...">
+                        <div class="card-body">
+                            <h3 class="card-heahing">Celery</h3>
+                            <p class="card-text">Price: 12</p>
+                            <button type="button" class="card-btn btn btn-warning">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                                Add To Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img/veg/cucumber.jpg" class="card-img-top" width="250" height="250" alt="...">
+                        <div class="card-body">
+                            <h3 class="card-heahing">Cucumber</h3>
+                            <p class="card-text">Price: 19</p>
+                            <button type="button" class="card-btn btn btn-warning">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                                Add To Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img/veg/garlic.jpg" class="card-img-top" width="250" height="250" alt="...">
+                        <div class="card-body">
+                            <h3 class="card-heahing">Garlic</h3>
+                            <p class="card-text">Price: 10</p>
+                            <button type="button" class="card-btn btn btn-warning">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                                Add To Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img/veg/lettuce.jpg" class="card-img-top" width="250" height="250" alt="...">
+                        <div class="card-body">
+                            <h3 class="card-heahing">Lettuce</h3>
+                            <p class="card-text">Price: 16</p>
+                            <button type="button" class="card-btn btn btn-warning">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                                Add To Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img/veg/onion.jpg" class="card-img-top" width="250" height="250" alt="...">
+                        <div class="card-body">
+                            <h3 class="card-heahing">Onion</h3>
+                            <p class="card-text">Price: 25</p>
+                            <button type="button" class="card-btn btn btn-warning">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                                Add To Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img/veg/pepper.jpg" class="card-img-top" width="250" height="250" alt="...">
+                        <div class="card-body">
+                            <h3 class="card-heahing">Pepper</h3>
+                            <p class="card-text">Price: 30</p>
+                            <button type="button" class="card-btn btn btn-warning">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                                Add To Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img/veg/potato.jpg" class="card-img-top" width="250" height="250" alt="...">
+                        <div class="card-body">
+                            <h3 class="card-heahing">Potato</h3>
+                            <p class="card-text">Price: 22</p>
+                            <button type="button" class="card-btn btn btn-warning">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                                Add To Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="img/veg/tometo.jpg" class="card-img-top" width="250" height="250" alt="...">
+                        <div class="card-body">
+                            <h3 class="card-heahing">Tometo</h3>
+                            <p class="card-text">Price: 28</p>
+                            <button type="button" class="card-btn btn btn-warning">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                                Add To Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Products -->
+    <!-- Start Basket -->
+    <div class="cart position-fixed top-0 bg-white basket">
+        <div class="close cl-cart position-absolute d-flex align-items-center justify-content-center">
+            <i class="fa-solid fa-xmark"></i>
+        </div>
+        <h2 class="p-2 ps-3 fs-1 fw-bold">Cart</h2>
+        <div class="boxes">
+            <!-- <div class="cart-box d-flex align-items-center justify-content-between p-2">
+                <img class="cart-img" src="img/fru/apple.jpg" alt="" width="40px">
+                <div class="nam-pri d-flex align-items-center justify-content-between">
+                    <h3 class="cart-heading">Apple</h3>
+                    <div class="cart-price">60</div>
+                </div>
+                <div class="quantity d-flex align-items-center">
+                    <div class="min d-flex align-items-center justify-content-center">-</div>
+                    <div class="num d-flex align-items-center justify-content-center">1</div>
+                    <div class="add d-flex align-items-center justify-content-center">+</div>
+                </div>
+            </div> -->
+        </div>
+        <div
+            class="cart-btns position-sticky top-100 left-0 d-flex align-items-center justify-content-between p-2 w-100">
+            <button type="button" class="cart-clear btn btn-danger">Clear All</button>
+            <button type="button" class="cart-checkout btn btn-warning">Check Out</button>
+        </div>
+    </div>
+    <!-- End Basket -->
+
+
+
+
+
+
+    <!-- bootstrap js -->
+    <script src="js/bootstrap.bundle.js"></script>
+    <!-- font awesome js -->
+    <script src="js/all.min.js"></script>
+    <!-- my script -->
+    <script src="js/script.js"></script>
+    <!-- my basket script -->
+    <script src="js/Basket.js"></script>
+</body>
+
+</html>
